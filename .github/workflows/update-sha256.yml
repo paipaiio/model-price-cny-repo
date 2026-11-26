@@ -1,0 +1,29 @@
+name: Update SHA256 Checksum
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'model_prices_cny.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  checksum:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate JSON and update SHA256
+        run: |
+          python3 -m json.tool model_prices_cny.json > /dev/null
+          sha256sum model_prices_cny.json | awk '{print $1}' > model_prices_cny.sha256
+          if ! git diff --quiet model_prices_cny.sha256; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add model_prices_cny.sha256
+            git commit -m "chore: update model_prices_cny.sha256 [skip ci]"
+            git push
+          fi
