@@ -443,5 +443,280 @@
     "output_cost_per_token": 2.3e-05,
     "litellm_provider": "volcengine",
     "mode": "video_generation"
+  },
+  "doubao-seedance-1-5-pro": {
+    "input_cost_per_token": 0.0,
+    "output_cost_per_token": 1.6e-05,
+    "litellm_provider": "volcengine",
+    "mode": "video_generation"
+  },
+  "doubao-seedance-1-0-pro": {
+    "input_cost_per_token": 0.0,
+    "output_cost_per_token": 1.5e-05,
+    "litellm_provider": "volcengine",
+    "mode": "video_generation"
+  },
+  "doubao-seedance-1-0-pro-fast": {
+    "input_cost_per_token": 0.0,
+    "output_cost_per_token": 8.4e-06,
+    "litellm_provider": "volcengine",
+    "mode": "video_generation"
+  },
+  "doubao-seedance-1-0-lite-t2v": {
+    "input_cost_per_token": 0.0,
+    "output_cost_per_token": 1e-05,
+    "litellm_provider": "volcengine",
+    "mode": "video_generation"
+  },
+  "doubao-seedance-1-0-lite-i2v": {
+    "input_cost_per_token": 0.0,
+    "output_cost_per_token": 1e-05,
+    "litellm_provider": "volcengine",
+    "mode": "video_generation"
+  },
+  "doubao-seedream-5-0-pro": {
+    "output_cost_per_image": 0.3,
+    "litellm_provider": "volcengine",
+    "mode": "image_generation"
+  },
+  "doubao-seedream-5-0-lite": {
+    "output_cost_per_image": 0.22,
+    "litellm_provider": "volcengine",
+    "mode": "image_generation"
+  },
+  "doubao-seedream-4-5": {
+    "output_cost_per_image": 0.25,
+    "litellm_provider": "volcengine",
+    "mode": "image_generation"
+  },
+  "doubao-seedream-4-0": {
+    "output_cost_per_image": 0.2,
+    "litellm_provider": "volcengine",
+    "mode": "image_generation"
+  },
+  "doubao-seedream-3-0-t2i": {
+    "output_cost_per_image": 0.2,
+    "litellm_provider": "volcengine",
+    "mode": "image_generation"
+  },
+  "doubao-seededit-3-0-i2i": {
+    "output_cost_per_image": 0.2,
+    "litellm_provider": "volcengine",
+    "mode": "image_generation"
+  },
+  "qwen-image-3.0": {
+    "output_cost_per_image": 0.18,
+    "litellm_provider": "dashscope",
+    "mode": "image_generation"
+  },
+  "qwen-image-3.0-pro": {
+    "output_cost_per_image": 0.25,
+    "litellm_provider": "dashscope",
+    "mode": "image_generation"
+  },
+  "qwen-image-2.0": {
+    "output_cost_per_image": 0.2,
+    "litellm_provider": "dashscope",
+    "mode": "image_generation"
+  },
+  "qwen-image-2.0-pro": {
+    "output_cost_per_image": 0.5,
+    "litellm_provider": "dashscope",
+    "mode": "image_generation"
+  },
+  "qwen-image": {
+    "output_cost_per_image": 0.2,
+    "litellm_provider": "dashscope",
+    "mode": "image_generation"
+  },
+  "qwen-image-plus": {
+    "output_cost_per_image": 0.2,
+    "litellm_provider": "dashscope",
+    "mode": "image_generation"
+  },
+  "qwen-image-edit": {
+    "output_cost_per_image": 0.2,
+    "litellm_provider": "dashscope",
+    "mode": "image_generation"
+  },
+  "wan2.6-image": {
+    "output_cost_per_image": 0.2,
+    "litellm_provider": "dashscope",
+    "mode": "image_generation"
+  },
+  "wan2.6-t2i": {
+    "output_cost_per_image": 0.2,
+    "litellm_provider": "dashscope",
+    "mode": "image_generation"
+  },
+  "wan2.5-t2i-preview": {
+    "output_cost_per_image": 0.2,
+    "litellm_provider": "dashscope",
+    "mode": "image_generation"
+  },
+  "wanx2.1-t2i-plus": {
+    "output_cost_per_image": 0.2,
+    "litellm_provider": "dashscope",
+    "mode": "image_generation"
+  },
+  "wanx2.1-t2i-turbo": {
+    "output_cost_per_image": 0.14,
+    "litellm_provider": "dashscope",
+    "mode": "image_generation"
+  },
+  "wan2.6-t2v": {
+    "output_cost_per_second": 0.6,
+    "litellm_provider": "dashscope",
+    "mode": "video_generation"
+  },
+  "wan2.6-i2v": {
+    "output_cost_per_second": 0.6,
+    "litellm_provider": "dashscope",
+    "mode": "video_generation"
+  },
+  "wan2.5-t2v-preview": {
+    "output_cost_per_second": 0.6,
+    "litellm_provider": "dashscope",
+    "mode": "video_generation"
+  },
+  "wan2.5-i2v-preview": {
+    "output_cost_per_second": 0.6,
+    "litellm_provider": "dashscope",
+    "mode": "video_generation"
+  },
+  "wan2.2-t2v-plus": {
+    "output_cost_per_second": 0.4,
+    "litellm_provider": "dashscope",
+    "mode": "video_generation"
+  },
+  "wan2.2-i2v-plus": {
+    "output_cost_per_second": 0.4,
+    "litellm_provider": "dashscope",
+    "mode": "video_generation"
+  },
+  "wan2.2-i2v-flash": {
+    "output_cost_per_second": 0.1,
+    "litellm_provider": "dashscope",
+    "mode": "video_generation"
+  },
+  "wanx2.1-t2v-plus": {
+    "output_cost_per_second": 0.7,
+    "litellm_provider": "dashscope",
+    "mode": "video_generation"
+  },
+  "wanx2.1-i2v-plus": {
+    "output_cost_per_second": 0.7,
+    "litellm_provider": "dashscope",
+    "mode": "video_generation"
+  },
+  "wanx2.1-t2v-turbo": {
+    "output_cost_per_second": 0.24,
+    "litellm_provider": "dashscope",
+    "mode": "video_generation"
+  },
+  "wanx2.1-i2v-turbo": {
+    "output_cost_per_second": 0.24,
+    "litellm_provider": "dashscope",
+    "mode": "video_generation"
+  },
+  "glm-image": {
+    "output_cost_per_image": 0.06,
+    "litellm_provider": "zhipu",
+    "mode": "image_generation"
+  },
+  "cogview-4": {
+    "output_cost_per_image": 0.06,
+    "litellm_provider": "zhipu",
+    "mode": "image_generation"
+  },
+  "cogview-3-plus": {
+    "output_cost_per_image": 0.06,
+    "litellm_provider": "zhipu",
+    "mode": "image_generation"
+  },
+  "cogview-3-flash": {
+    "output_cost_per_image": 0.0,
+    "litellm_provider": "zhipu",
+    "mode": "image_generation"
+  },
+  "cogvideox-3": {
+    "output_cost_per_second": 0.2,
+    "litellm_provider": "zhipu",
+    "mode": "video_generation"
+  },
+  "cogvideox-2": {
+    "output_cost_per_second": 0.1,
+    "litellm_provider": "zhipu",
+    "mode": "video_generation"
+  },
+  "cogvideox-flash": {
+    "output_cost_per_second": 0.0,
+    "litellm_provider": "zhipu",
+    "mode": "video_generation"
+  },
+  "image-01": {
+    "output_cost_per_image": 0.025,
+    "litellm_provider": "minimax",
+    "mode": "image_generation"
+  },
+  "image-01-live": {
+    "output_cost_per_image": 0.025,
+    "litellm_provider": "minimax",
+    "mode": "image_generation"
+  },
+  "minimax-hailuo-2.3": {
+    "output_cost_per_second": 0.3,
+    "litellm_provider": "minimax",
+    "mode": "video_generation"
+  },
+  "minimax-hailuo-2.3-fast": {
+    "output_cost_per_second": 0.15,
+    "litellm_provider": "minimax",
+    "mode": "video_generation"
+  },
+  "minimax-hailuo-02": {
+    "output_cost_per_second": 0.25,
+    "litellm_provider": "minimax",
+    "mode": "video_generation"
+  },
+  "kling-v2-6": {
+    "output_cost_per_second": 0.45,
+    "litellm_provider": "kling",
+    "mode": "video_generation"
+  },
+  "kling-v2-5-turbo": {
+    "output_cost_per_second": 0.3,
+    "litellm_provider": "kling",
+    "mode": "video_generation"
+  },
+  "kling-v2-1": {
+    "output_cost_per_second": 0.4,
+    "litellm_provider": "kling",
+    "mode": "video_generation"
+  },
+  "kling-v2-1-master": {
+    "output_cost_per_second": 1.0,
+    "litellm_provider": "kling",
+    "mode": "video_generation"
+  },
+  "viduq2-pro": {
+    "output_cost_per_second": 0.3,
+    "litellm_provider": "vidu",
+    "mode": "video_generation"
+  },
+  "viduq2-pro-fast": {
+    "output_cost_per_second": 0.1,
+    "litellm_provider": "vidu",
+    "mode": "video_generation"
+  },
+  "viduq2-turbo": {
+    "output_cost_per_second": 0.2,
+    "litellm_provider": "vidu",
+    "mode": "video_generation"
+  },
+  "viduq2": {
+    "output_cost_per_second": 0.25,
+    "litellm_provider": "vidu",
+    "mode": "video_generation"
   }
 }
